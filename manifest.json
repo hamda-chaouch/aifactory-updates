@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "ffmpeg": {
-    "version": "autobuild-2026-12-31-12-43",
-    "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-31-12-43/ffmpeg-N-131233-gbb18a56c46-win64-lgpl.zip",
-    "sha256": "13B6607671701BEFB647E216D7DDD6563228BBE458A976151857805EE802BC1E"
+    "version": "autobuild-2027-01-01-12-40",
+    "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2027-01-01-12-40/ffmpeg-N-131247-g98908e3a4e-win64-lgpl.zip",
+    "sha256": "BA8BC82E0713A78D4998D5F712AFB482E8A6D1C993E56CA11AA5615637DDA55D"
   }
 }
